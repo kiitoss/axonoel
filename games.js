@@ -12,8 +12,8 @@ window.GAMES = [
     title: "AxoClicker",
     description: "Clique. Clique. Clique. C'est le bruit de la production qui augmente.",
     image: "images/axoclicker.png",
-    url: "https://www.axopen.com/",
-    soon: true,
+    url: "https://clicker.axopen.cloud/",
+    tag: "Nouveau",
   },
   {
     title: "AxoMaster",
